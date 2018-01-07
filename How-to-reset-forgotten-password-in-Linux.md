@@ -8,3 +8,4 @@ Initially turn on your laptop.
 * Then save it by pressing **F10 button**.
 * Then new terminal screen will appear. In that terminal type **mount -rw -o remount /** and press enter.
 * After that, change your laptop login password by typing **passwd username** in that terminal screen and press Enter button to create a new password.
+* Press Ctrl+alt+del, the system restarts and enter the new password and your back to normal
